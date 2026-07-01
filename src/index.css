@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Helvetica Neue", Helvetica, Arial, "Microsoft YaHei", sans-serif;
+  --font-display: "Helvetica Neue", Helvetica, Arial, "Microsoft YaHei", sans-serif;
+  --font-mono: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+/* Custom styles for video cover typography outline to match Casey Neistat's high-contrast bold numbers */
+.day-number-stroke {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-weight: 800; /* Extra bold */
+  text-shadow: 
+    -1px -1px 0 #000,  
+     1px -1px 0 #000,
+    -1px  1px 0 #000,
+     1px  1px 0 #000,
+     2px 2px 3px rgba(0,0,0,0.7);
+}
+
+.title-shadow {
+  text-shadow: 
+    -1px -1px 0 #000,  
+     1px -1px 0 #000,
+    -1px  1px 0 #000,
+     1px  1px 0 #000,
+     2px 2px 4px rgba(0,0,0,0.9);
+}
+

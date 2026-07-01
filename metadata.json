@@ -1,0 +1,6 @@
+{
+  "name": "Myh's Archive",
+  "description": "A calendar-based video archive for Myh's Bilibili content, in the style of Casey Neistat's daily vlog calendar, customized with Bilibili pink accents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
